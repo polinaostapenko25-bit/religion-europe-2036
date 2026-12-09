@@ -3,3 +3,7 @@ __pycache__/
 *.py[cod]
 *.sav
 *.zip
+.Rhistory
+.RData
+*.rds
+renv/library/
